@@ -9,7 +9,7 @@ Bans a user. Obviously.
 Kicks a user.
 
 ### `;purge` `ammount`
-Deletes ammount number of messages.
+Deletes amount number of messages.
 
 ## Fun Module:
 
