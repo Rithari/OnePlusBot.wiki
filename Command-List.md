@@ -8,7 +8,7 @@ Bans a user. Obviously.
 ### `;kick` `usertag` `reason`
 Kicks a user.
 
-### `;purge` `ammount`
+### `;purge` `amount`
 Deletes amount number of messages.
 
 ## Fun Module:
