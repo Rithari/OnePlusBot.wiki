@@ -5,6 +5,9 @@
 ### `;ban` `usertag` `reason`
 Bans a user. Obviously.
 
+### `;kick` `usertag` `reason`
+Kicks a user.
+
 ### `;purge` `ammount`
 Deletes ammount number of messages.
 
