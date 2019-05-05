@@ -37,7 +37,7 @@ Outputs time left until a certain date.
 Makes the bot repeat a string.
 
 ### `;help`
-Displays this.
+Gives a link to this Command List.
 
 ### `;ping`
 Displays bot's ping to Discord.
