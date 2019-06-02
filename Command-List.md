@@ -1,4 +1,4 @@
-# This is the Command List for the OnePlusBot. It's made by and with fans!™
+# This is the Command List for the OnePlusBot. It's made by and with the fans!™
 
 ## Moderation Module:
 
